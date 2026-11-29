@@ -1,0 +1,25 @@
+- id: pta
+  options:
+    cs: 2-obj
+    only-app: true
+    implicit-entries: false
+    distinguish-string-constants: reflection
+    merge-string-objects: true
+    merge-string-builders: true
+    merge-exception-objects: true
+    handle-invokedynamic: false
+    propagate-types:
+    - reference
+    advanced: null
+    dump: false
+    dump-ci: false
+    dump-yaml: false
+    expected-file: null
+    reflection-inference: string-constant
+    reflection-log: null
+    taint-config: <REPO_ROOT>/baseline/taie/taint-config-base.yml
+    taint-config-providers: []
+    taint-interactive-mode: false
+    spring: false
+    plugins: []
+    time-limit: -1

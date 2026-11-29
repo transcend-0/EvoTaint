@@ -1,0 +1,33 @@
+optionsFile: null
+printHelp: false
+classPath:
+- benchmark/lib/servlet-api.jar
+- benchmark/lib/commons-lang-2.5.jar
+- benchmark/lib/commons-codec-1.5.jar
+- benchmark/lib/javamail-1.4.4.jar
+appClassPath:
+- benchmark/build/juliet-subset.jar
+mainClass: juliet.bench.BenchDriverMain
+inputClasses: []
+javaVersion: 17
+useCurrentJRE: false
+androidMode: false
+androidJars: android-benchmarks/android-platforms
+worldBuilderClass: pascal.taie.frontend.java.JavaWorldBuilder
+outputDir: baseline/taie/tai-e-output-evolved
+preBuildIR: false
+worldCacheMode: false
+scope: APP
+nativeModel: true
+planFile: null
+analyses:
+  pta:
+    cs: 2-obj
+    only-app: true
+    implicit-entries: false
+    taint-config: <REPO_ROOT>/baseline/taie/taint-config-evolved.yml
+onlyGenPlan: false
+keepResult:
+- $KEEP-ALL
+jreDir: <JDK17_HOME>
+ssa: false

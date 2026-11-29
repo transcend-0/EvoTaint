@@ -1,0 +1,149 @@
+[
+  {
+    "signature": "IO.staticReturnsTrue",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "f76cb7599576",
+    "hit_count": 1
+  },
+  {
+    "signature": "IO.staticReturnsFalse",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "95a0f0ce87e9",
+    "hit_count": 0
+  },
+  {
+    "signature": "java.sql.PreparedStatement.setString",
+    "role": "SANITIZER",
+    "transfer_rule": "none",
+    "hit_count": 1
+  },
+  {
+    "signature": "IO.writeLine",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "6af2586226b7",
+    "hit_count": 2
+  },
+  {
+    "signature": "IO.getDBConnection",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "c8f5889a547c",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_008b.sourceStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_008b.sourceStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015c.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015d.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015e.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "5bc698432d7f",
+    "hit_count": 0
+  },
+  {
+    "signature": "java.lang.String.replaceAll",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 1
+  },
+  {
+    "signature": "Case_022b.sinkStep_2",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_029b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "ca7c7365cc81",
+    "hit_count": 0
+  },
+  {
+    "signature": "java.net.URLEncoder.encode",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_036b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "1d552bec7818",
+    "hit_count": 0
+  },
+  {
+    "signature": "java.lang.String.split",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 1
+  },
+  {
+    "signature": "java.util.HashMap.get",
+    "role": "PROPAGATOR",
+    "transfer_rule": "base -> return",
+    "hit_count": 1
+  },
+  {
+    "signature": "org.apache.commons.lang.StringEscapeUtils.escapeXml",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_036b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "faff93d96957",
+    "hit_count": 0
+  },
+  {
+    "signature": "java.io.ObjectOutputStream.writeObject",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 1
+  },
+  {
+    "signature": "java.io.ObjectInputStream.readObject",
+    "role": "PROPAGATOR",
+    "transfer_rule": "base -> return",
+    "hit_count": 1
+  },
+  {
+    "signature": "Case_037b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "9b7d2218b1ab",
+    "hit_count": 0
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "skill_id": "PREPARED_STATEMENT_BINDS_TAINTED_VALUES",
+    "ast_trigger": "prepareStatement\\s*\\(\\s*\"[^\"+]*\"\\s*\\)[\\s\\S]*?\\.setString\\s*\\(",
+    "verification_steps": "Verify the SQL passed to prepareStatement is constant and the tainted value is supplied only as a bound parameter before execute.",
+    "trigger_count": 0
+  },
+  {
+    "skill_id": "STATIC_FIELD_CONSTANT_OVERWRITE_BEFORE_READ",
+    "ast_trigger": "data\\s*=\\s*\"[^\"]*\"\\s*;[\\s\\S]*?(?:\\.\\s*)?sinkStep_\\w*\\s*\\(",
+    "verification_steps": "Confirm the constant assignment dominates the helper call, and that the helper reads the field only after that assignment without any intervening write.",
+    "trigger_count": 0
+  }
+]

@@ -1,0 +1,37 @@
+cwe,config,total,tp,fp,fn,tn,precision,recall,f1
+CWE89,Tai-e (Baseline),16,6,0,2,8,1.0,0.75,0.8571
+CWE89,V1: Base-ReAct,16,8,4,0,4,0.6667,1.0,0.8
+CWE89,V2: EvoTaint-Mem,16,8,0,0,8,1.0,1.0,1.0
+CWE89,V3: EvoTaint-Full (Online),16,7,6,1,2,0.5385,0.875,0.6667
+CWE89,V3: EvoTaint-Full (Held-out 80),12,6,0,0,6,1.0,1.0,1.0
+CWE89,Hybrid Co-Evolved (Tai-e + EvoTaint),16,7,0,1,8,1.0,0.875,0.9333
+CWE78,Tai-e (Baseline),16,6,0,2,8,1.0,0.75,0.8571
+CWE78,V1: Base-ReAct,16,8,0,0,8,1.0,1.0,1.0
+CWE78,V2: EvoTaint-Mem,16,8,0,0,8,1.0,1.0,1.0
+CWE78,V3: EvoTaint-Full (Online),16,8,0,0,8,1.0,1.0,1.0
+CWE78,V3: EvoTaint-Full (Held-out 80),12,6,0,0,6,1.0,1.0,1.0
+CWE78,Hybrid Co-Evolved (Tai-e + EvoTaint),16,7,0,1,8,1.0,0.875,0.9333
+CWE80,Tai-e (Baseline),16,0,0,8,8,0.0,0.0,0.0
+CWE80,V1: Base-ReAct,16,8,0,0,8,1.0,1.0,1.0
+CWE80,V2: EvoTaint-Mem,16,8,0,0,8,1.0,1.0,1.0
+CWE80,V3: EvoTaint-Full (Online),16,8,0,0,8,1.0,1.0,1.0
+CWE80,V3: EvoTaint-Full (Held-out 80),14,7,0,0,7,1.0,1.0,1.0
+CWE80,Hybrid Co-Evolved (Tai-e + EvoTaint),16,7,0,1,8,1.0,0.875,0.9333
+CWE23,Tai-e (Baseline),16,6,1,2,7,0.8571,0.75,0.8
+CWE23,V1: Base-ReAct,16,8,0,0,8,1.0,1.0,1.0
+CWE23,V2: EvoTaint-Mem,16,7,0,1,8,1.0,0.875,0.9333
+CWE23,V3: EvoTaint-Full (Online),16,8,0,0,8,1.0,1.0,1.0
+CWE23,V3: EvoTaint-Full (Held-out 80),14,6,0,1,7,1.0,0.8571,0.9231
+CWE23,Hybrid Co-Evolved (Tai-e + EvoTaint),16,7,0,1,8,1.0,0.875,0.9333
+CWE113,Tai-e (Baseline),16,6,6,2,2,0.5,0.75,0.6
+CWE113,V1: Base-ReAct,16,8,5,0,3,0.6154,1.0,0.7619
+CWE113,V2: EvoTaint-Mem,16,8,3,0,5,0.7273,1.0,0.8421
+CWE113,V3: EvoTaint-Full (Online),16,8,0,0,8,1.0,1.0,1.0
+CWE113,V3: EvoTaint-Full (Held-out 80),14,7,5,0,2,0.5833,1.0,0.7368
+CWE113,Hybrid Co-Evolved (Tai-e + EvoTaint),16,7,0,1,8,1.0,0.875,0.9333
+CWE643,Tai-e (Baseline),16,0,0,8,8,0.0,0.0,0.0
+CWE643,V1: Base-ReAct,16,8,2,0,6,0.8,1.0,0.8889
+CWE643,V2: EvoTaint-Mem,16,8,1,0,7,0.8889,1.0,0.9412
+CWE643,V3: EvoTaint-Full (Online),16,7,1,1,7,0.875,0.875,0.875
+CWE643,V3: EvoTaint-Full (Held-out 80),14,7,6,0,1,0.5385,1.0,0.7
+CWE643,Hybrid Co-Evolved (Tai-e + EvoTaint),16,0,0,8,8,0.0,0.0,0.0

@@ -1,0 +1,55 @@
+category,config,total,tp,fp,fn,tn,precision,recall,f1
+branch_predicate,Tai-e (Baseline),12,4,1,2,5,0.8,0.6667,0.7273
+branch_predicate,V1: Base-ReAct,12,6,0,0,6,1.0,1.0,1.0
+branch_predicate,V2: EvoTaint-Mem,12,6,0,0,6,1.0,1.0,1.0
+branch_predicate,V3: EvoTaint-Full (Online),12,6,1,0,5,0.8571,1.0,0.9231
+branch_predicate,V3: EvoTaint-Full (Held-out 80),10,5,2,0,3,0.7143,1.0,0.8333
+branch_predicate,Hybrid Co-Evolved (Tai-e + EvoTaint),12,5,0,1,6,1.0,0.8333,0.9091
+correlated_flag,Tai-e (Baseline),12,4,1,2,5,0.8,0.6667,0.7273
+correlated_flag,V1: Base-ReAct,12,6,2,0,4,0.75,1.0,0.8571
+correlated_flag,V2: EvoTaint-Mem,12,6,0,0,6,1.0,1.0,1.0
+correlated_flag,V3: EvoTaint-Full (Online),12,6,2,0,4,0.75,1.0,0.8571
+correlated_flag,V3: EvoTaint-Full (Held-out 80),10,5,2,0,3,0.7143,1.0,0.8333
+correlated_flag,Hybrid Co-Evolved (Tai-e + EvoTaint),12,5,0,1,6,1.0,0.8333,0.9091
+deep_call_chain,Tai-e (Baseline),12,4,1,2,5,0.8,0.6667,0.7273
+deep_call_chain,V1: Base-ReAct,12,6,2,0,4,0.75,1.0,0.8571
+deep_call_chain,V2: EvoTaint-Mem,12,6,1,0,5,0.8571,1.0,0.9231
+deep_call_chain,V3: EvoTaint-Full (Online),12,6,1,0,5,0.8571,1.0,0.9231
+deep_call_chain,V3: EvoTaint-Full (Held-out 80),10,4,2,1,3,0.6667,0.8,0.7273
+deep_call_chain,Hybrid Co-Evolved (Tai-e + EvoTaint),12,5,0,1,6,1.0,0.8333,0.9091
+field_and_alias,Tai-e (Baseline),12,4,2,2,4,0.6667,0.6667,0.6667
+field_and_alias,V1: Base-ReAct,12,6,1,0,5,0.8571,1.0,0.9231
+field_and_alias,V2: EvoTaint-Mem,12,6,0,0,6,1.0,1.0,1.0
+field_and_alias,V3: EvoTaint-Full (Online),12,6,1,0,5,0.8571,1.0,0.9231
+field_and_alias,V3: EvoTaint-Full (Held-out 80),10,5,0,0,5,1.0,1.0,1.0
+field_and_alias,Hybrid Co-Evolved (Tai-e + EvoTaint),12,5,0,1,6,1.0,0.8333,0.9091
+arrays,Tai-e (Baseline),12,4,1,2,5,0.8,0.6667,0.7273
+arrays,V1: Base-ReAct,12,6,3,0,3,0.6667,1.0,0.8
+arrays,V2: EvoTaint-Mem,12,6,0,0,6,1.0,1.0,1.0
+arrays,V3: EvoTaint-Full (Online),12,6,1,0,5,0.8571,1.0,0.9231
+arrays,V3: EvoTaint-Full (Held-out 80),10,5,1,0,4,0.8333,1.0,0.9091
+arrays,Hybrid Co-Evolved (Tai-e + EvoTaint),12,5,0,1,6,1.0,0.8333,0.9091
+collections,Tai-e (Baseline),12,0,0,6,6,0.0,0.0,0.0
+collections,V1: Base-ReAct,12,6,1,0,5,0.8571,1.0,0.9231
+collections,V2: EvoTaint-Mem,12,6,1,0,5,0.8571,1.0,0.9231
+collections,V3: EvoTaint-Full (Online),12,6,0,0,6,1.0,1.0,1.0
+collections,V3: EvoTaint-Full (Held-out 80),10,5,1,0,4,0.8333,1.0,0.9091
+collections,Hybrid Co-Evolved (Tai-e + EvoTaint),12,5,0,1,6,1.0,0.8333,0.9091
+serialization,Tai-e (Baseline),12,0,0,6,6,0.0,0.0,0.0
+serialization,V1: Base-ReAct,12,6,2,0,4,0.75,1.0,0.8571
+serialization,V2: EvoTaint-Mem,12,6,1,0,5,0.8571,1.0,0.9231
+serialization,V3: EvoTaint-Full (Online),12,6,0,0,6,1.0,1.0,1.0
+serialization,V3: EvoTaint-Full (Held-out 80),10,5,2,0,3,0.7143,1.0,0.8333
+serialization,Hybrid Co-Evolved (Tai-e + EvoTaint),12,0,0,6,6,0.0,0.0,0.0
+polymorphism,Tai-e (Baseline),12,4,1,2,5,0.8,0.6667,0.7273
+polymorphism,V1: Base-ReAct,12,6,0,0,6,1.0,1.0,1.0
+polymorphism,V2: EvoTaint-Mem,12,5,1,1,5,0.8333,0.8333,0.8333
+polymorphism,V3: EvoTaint-Full (Online),12,4,1,2,5,0.8,0.6667,0.7273
+polymorphism,V3: EvoTaint-Full (Held-out 80),10,5,1,0,4,0.8333,1.0,0.9091
+polymorphism,Hybrid Co-Evolved (Tai-e + EvoTaint),12,5,0,1,6,1.0,0.8333,0.9091
+OVERALL,Tai-e (Baseline),96,24,7,24,41,0.7742,0.5,0.6076
+OVERALL,V1: Base-ReAct,96,48,11,0,37,0.8136,1.0,0.8972
+OVERALL,V2: EvoTaint-Mem,96,47,4,1,44,0.9216,0.9792,0.9495
+OVERALL,V3: EvoTaint-Full (Online),96,46,7,2,41,0.8679,0.9583,0.9109
+OVERALL,V3: EvoTaint-Full (Held-out 80),80,39,11,1,29,0.78,0.975,0.8667
+OVERALL,Hybrid Co-Evolved (Tai-e + EvoTaint),96,35,0,13,48,1.0,0.7292,0.8434

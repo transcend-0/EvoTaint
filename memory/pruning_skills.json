@@ -1,0 +1,32 @@
+[
+  {
+    "skill_id": "URL_ENCODED_COOKIE_VALUE_BLOCKS_INJECTION",
+    "ast_trigger": "URLEncoder\\.encode\\s*\\([^,]+,\\s*[^\\)]+\\)",
+    "verification_steps": "Confirm the tainted value is the first argument, the encoded result is used as the cookie or HTTP header value, and the encoder escapes CR/LF and special characters.",
+    "trigger_count": 0
+  },
+  {
+    "skill_id": "ESCAPED_XPATH_QUERY_INPUT",
+    "ast_trigger": "XPath\\.evaluate\\s*\\([^;]*escapeXml\\s*\\(",
+    "verification_steps": "Verify every request-derived value interpolated into the XPath expression is passed through escapeXml before concatenation and that no unsanitized alias reaches the sink.",
+    "trigger_count": 0
+  },
+  {
+    "skill_id": "XML_ESCAPE_BLOCKS_XPATH_LITERAL_INJECTION",
+    "ast_trigger": "escapeXml\\s*\\(\\s*[^)]*\\)\\s*;",
+    "verification_steps": "Confirm every attacker-controlled value interpolated into the XPath query is passed through the verified XML-escaping sanitizer before concatenation.",
+    "trigger_count": 0
+  },
+  {
+    "skill_id": "PREPARED_STATEMENT_PARAMETER_BINDING_BLOCKS_SQL_TAINT",
+    "ast_trigger": "PreparedStatement\\.set[A-Za-z]+\\s*\\(",
+    "verification_steps": "Verify that tainted data reaches a PreparedStatement setter argument and is not concatenated into the SQL passed to prepareStatement.",
+    "trigger_count": 0
+  },
+  {
+    "skill_id": "CONSTANT_ONLY_SERIALIZATION_FLOW",
+    "ast_trigger": "ObjectOutputStream\\.writeObject\\s*\\([^;]*\\b(constant|string literal)\\b",
+    "verification_steps": "Track the serialized value through deserialization and confirm that no source-derived value is assigned before the sink; classify the sink as non-vulnerable when its arguments remain constant.",
+    "trigger_count": 0
+  }
+]

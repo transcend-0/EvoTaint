@@ -1,0 +1,144 @@
+sources:
+- kind: call
+  method: '<javax.servlet.http.HttpServletRequest^: java.lang.String getParameter(java.lang.String)>'
+  index: result
+- kind: call
+  method: '<javax.servlet.http.HttpServletRequest^: * getParameterValues(java.lang.String)>'
+  index: result
+- kind: call
+  method: '<javax.servlet.http.HttpServletRequest^: java.lang.String getQueryString()>'
+  index: result
+- kind: call
+  method: '<javax.servlet.http.HttpServletRequest^: * getCookies()>'
+  index: result
+- kind: call
+  method: '<javax.servlet.http.HttpServletRequest^: java.lang.String getHeader(java.lang.String)>'
+  index: result
+- kind: call
+  method: '<javax.servlet.http.HttpServletRequest^: java.util.Enumeration getHeaders(java.lang.String)>'
+  index: result
+- kind: call
+  method: '<javax.servlet.http.HttpSession^: java.lang.Object getAttribute(java.lang.String)>'
+  index: result
+- kind: call
+  method: '<java.util.Properties: java.lang.String getProperty(java.lang.String)>'
+  index: result
+sinks:
+- method: '<java.io.PrintWriter^: void println(java.lang.String)>'
+  index: 0
+- method: '<java.io.PrintWriter^: void println(java.lang.Object)>'
+  index: 0
+- method: '<java.io.PrintWriter^: void write(java.lang.String)>'
+  index: 0
+- method: '<java.sql.Statement^: boolean execute(java.lang.String)>'
+  index: 0
+- method: '<java.sql.Statement^: java.sql.ResultSet executeQuery(java.lang.String)>'
+  index: 0
+- method: '<java.sql.Statement^: int executeUpdate(java.lang.String)>'
+  index: 0
+- method: '<java.sql.Statement^: void addBatch(java.lang.String)>'
+  index: 0
+- method: '<java.sql.Connection^: java.sql.PreparedStatement prepareStatement(java.lang.String)>'
+  index: 0
+- method: '<javax.servlet.http.HttpServletResponse^: void sendRedirect(java.lang.String)>'
+  index: 0
+- method: '<javax.servlet.http.HttpServletResponse^: void addCookie(javax.servlet.http.Cookie)>'
+  index: 0
+- method: '<javax.servlet.http.HttpServletResponse^: void addHeader(java.lang.String,java.lang.String)>'
+  index: 1
+- method: '<javax.servlet.http.HttpServletResponse^: void setHeader(java.lang.String,java.lang.String)>'
+  index: 1
+- method: '<java.io.FileInputStream: void <init>(java.lang.String)>'
+  index: 0
+- method: '<java.io.FileInputStream: void <init>(java.io.File)>'
+  index: 0
+- method: '<java.lang.Runtime: java.lang.Process exec(java.lang.String)>'
+  index: 0
+- method: '<java.lang.Runtime: java.lang.Process exec(*)>'
+  index: 0
+- method: '<javax.xml.xpath.XPath^: java.lang.Object evaluate(java.lang.String,org.xml.sax.InputSource,javax.xml.namespace.QName)>'
+  index: 0
+- method: '<javax.xml.xpath.XPath^: java.lang.String evaluate(java.lang.String,org.xml.sax.InputSource)>'
+  index: 0
+transfers:
+- method: '<java.lang.String: java.lang.String concat(java.lang.String)>'
+  from: base
+  to: result
+- method: '<java.lang.String: java.lang.String concat(java.lang.String)>'
+  from: 0
+  to: result
+- method: '<java.lang.AbstractStringBuilder^: * append(java.lang.String)>'
+  from: 0
+  to: base
+- method: '<java.lang.AbstractStringBuilder^: * append(java.lang.Object)>'
+  from: 0
+  to: base
+- method: '<java.lang.AbstractStringBuilder^: * append(*)>'
+  from: 0
+  to: base
+- method: '<java.lang.AbstractStringBuilder^: * append(*)>'
+  from: 0
+  to: result
+- method: '<java.lang.AbstractStringBuilder^: * append(*)>'
+  from: base
+  to: result
+- method: '<java.lang.AbstractStringBuilder^: java.lang.String toString()>'
+  from: base
+  to: result
+- method: '<java.lang.StringBuilder: void <init>(java.lang.String)>'
+  from: 0
+  to: base
+- method: '<java.lang.StringBuffer: void <init>(java.lang.String)>'
+  from: 0
+  to: base
+- method: '<java.io.File: void <init>(java.lang.String)>'
+  from: 0
+  to: base
+- method: '<javax.servlet.http.Cookie: void <init>(java.lang.String,java.lang.String)>'
+  from: 1
+  to: base
+- method: '<java.lang.String: java.lang.String replaceAll(java.lang.String,java.lang.String)>'
+  from: base
+  to: result
+  type: java.lang.String
+- method: '<java.lang.String: * split(java.lang.String)>'
+  from: base
+  to: result[*]
+  type: java.lang.String
+- method: '<java.util.Map^: java.lang.Object get(java.lang.Object)>'
+  from: base
+  to: result
+  type: java.lang.String
+- method: '<java.util.Map^: java.lang.Object put(java.lang.Object,java.lang.Object)>'
+  from: 1
+  to: base
+- method: '<java.io.ObjectOutput^: void writeObject(java.lang.Object)>'
+  from: 0
+  to: base
+- method: '<java.io.ObjectOutputStream: void <init>(java.io.OutputStream)>'
+  from: base
+  to: 0
+- method: '<java.io.ByteArrayOutputStream: * toByteArray()>'
+  from: base
+  to: result
+- method: '<java.io.ByteArrayInputStream: void <init>(*)>'
+  from: 0
+  to: base
+- method: '<java.io.ObjectInputStream: void <init>(java.io.InputStream)>'
+  from: 0
+  to: base
+- method: '<java.io.ObjectInput^: java.lang.Object readObject()>'
+  from: base
+  to: result
+  type: java.lang.String
+sanitizers:
+- kind: param
+  method: '<java.sql.PreparedStatement^: void setString(int,java.lang.String)>'
+  index: 1
+- kind: param
+  method: '<java.net.URLEncoder: java.lang.String encode(java.lang.String,java.lang.String)>'
+  index: 0
+- kind: param
+  method: '<org.apache.commons.lang.StringEscapeUtils: java.lang.String escapeXml(java.lang.String)>'
+  index: 0
+call-site-mode: true

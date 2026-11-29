@@ -1,0 +1,468 @@
+[
+  {
+    "signature": "IO.staticReturnsTrue",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "f76cb7599576",
+    "hit_count": 11
+  },
+  {
+    "signature": "IO.staticReturnsFalse",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "95a0f0ce87e9",
+    "hit_count": 5
+  },
+  {
+    "signature": "java.sql.PreparedStatement.setString",
+    "role": "SANITIZER",
+    "transfer_rule": "none",
+    "hit_count": 7
+  },
+  {
+    "signature": "IO.writeLine",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "6af2586226b7",
+    "hit_count": 12
+  },
+  {
+    "signature": "java.lang.String.replaceAll",
+    "role": "PROPAGATOR",
+    "transfer_rule": "base -> return",
+    "hit_count": 13
+  },
+  {
+    "signature": "java.net.URLEncoder.encode",
+    "role": "SANITIZER",
+    "transfer_rule": "none",
+    "hit_count": 5
+  },
+  {
+    "signature": "java.lang.String.split",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 14
+  },
+  {
+    "signature": "org.apache.commons.lang.StringEscapeUtils.escapeXml",
+    "role": "SANITIZER",
+    "transfer_rule": "none",
+    "hit_count": 6
+  },
+  {
+    "signature": "Case_008b.sourceStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_008b.sourceStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_009b.sourceStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_009b.sourceStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_010b.sourceStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_010b.sourceStep_2",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_011b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_011b.sinkStep_2",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_013b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_013c.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_013d.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_013e.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "dc718fee79b6",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_014b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_014c.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_014d.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015c.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015d.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> arg0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_015e.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "leaf_body_hash": "b30de873f86f",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_016b.sinkStep_2",
+    "role": "REFLECTIVE_TARGET",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_016c.sinkStep_2",
+    "role": "REFLECTIVE_TARGET",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_016d.sinkStep_2",
+    "role": "REFLECTIVE_TARGET",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_016e.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "f67e02e3f9e5",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_017b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_017c.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_017d.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_017e.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "8391a3321764",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_018b.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_018c.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_018d.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_018e.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "6cca0e87f390",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_019b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_020b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_023b.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_025b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "e5151c850d8c",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_025b.sinkStep_2",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> none",
+    "leaf_body_hash": "6ceb7bbe5e39",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_026b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "9097c8e60bd9",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_026b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "ce1a8200d472",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_027b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "1dccbc1824bb",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_028b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "57bc2bb8552e",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_029b.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "ca7c7365cc81",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_029b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "0e3769d802a0",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_031b.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "80fdc09cc076",
+    "hit_count": 0
+  },
+  {
+    "signature": "java.util.HashMap.get",
+    "role": "PROPAGATOR",
+    "transfer_rule": "base -> return",
+    "hit_count": 9
+  },
+  {
+    "signature": "java.util.HashMap.put",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg1 -> base",
+    "hit_count": 5
+  },
+  {
+    "signature": "Case_032b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "leaf_body_hash": "1e17174a5641",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_034b.sinkStep_2",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "ccbbf1656033",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_035b.sinkStep_1",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "372c0d830ccb",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_035b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "31b9e7e05245",
+    "hit_count": 0
+  },
+  {
+    "signature": "java.io.ObjectOutputStream.writeObject",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "hit_count": 11
+  },
+  {
+    "signature": "java.io.ObjectInputStream.readObject",
+    "role": "PROPAGATOR",
+    "transfer_rule": "base -> return",
+    "hit_count": 11
+  },
+  {
+    "signature": "Case_037b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "9b7d2218b1ab",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_037b.sinkStep_2",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "arg0 -> field",
+    "leaf_body_hash": "feff84ef60b8",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_038b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "e5ea98040860",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_038b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "bfa9b87f1a7a",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_040b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "278c69cb2b5e",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_041b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> return",
+    "leaf_body_hash": "7bcd8d52205c",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_042b.sinkStep_1",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "a2c002626c85",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_042b.sinkStep_2",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> field",
+    "leaf_body_hash": "d352d2116d92",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_043_impl1.action",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "0dae2a9d341e",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_044_impl1.action",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "39a910e8b4c4",
+    "hit_count": 1
+  },
+  {
+    "signature": "Case_046_impl2.action",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "9160ef26b41d",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_047_impl2.action",
+    "role": "PROPAGATOR",
+    "transfer_rule": "arg0 -> base",
+    "leaf_body_hash": "3d6b572074be",
+    "hit_count": 0
+  },
+  {
+    "signature": "Case_048_impl1.action",
+    "role": "SAFE_HELPER",
+    "transfer_rule": "none",
+    "leaf_body_hash": "d248cd87c7d4",
+    "hit_count": 0
+  }
+]

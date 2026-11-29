@@ -1,0 +1,509 @@
+java.version: 17.0.21.1
+java.version.date: 2026-11-17
+java.runtime.version: 17.0.21.1+2
+java.vendor: Eclipse Adoptium
+java.vendor.version: Temurin-17.0.21.1+2
+os.name: Linux
+os.version: 5.13.0-40-generic
+os.arch: amd64
+Available CPU cores: 64
+Total memory: 257602MB
+Tai-e Version: 0.5.4
+Tai-e Commit: 6474e7da62fb1f3b692331040e66692cbf4d630d
+Writing analysis plan to <REPO_ROOT>/baseline/taie/tai-e-output-evolved/tai-e-plan.yml
+[WorldBuilder] starts ...
+
+6674 classes with 69479 methods in the world
+[WorldBuilder] elapsed time: 0.76s; CPU usage: start 2.50%, peak 14.29%, end 74.57%; Memory usage: start 79MB, peak 79MB, end 221MB
+[pta] starts ...
+Loading taint config from <REPO_ROOT>/baseline/taie/taint-config-evolved.yml
+TaintConfig:
+sources:
+  - { kind: "call", method: "<juliet.bench.BenchMocks$MockHttpServletRequest: java.lang.String getParameter(java.lang.String)>", index: "result", type: "java.lang.String" }
+  - { kind: "call", method: "<juliet.bench.BenchMocks$MockHttpServletRequest: java.lang.String[] getParameterValues(java.lang.String)>", index: "result", type: "java.lang.String[]" }
+  - { kind: "call", method: "<javax.servlet.http.HttpServletRequest: java.lang.String getQueryString()>", index: "result", type: "java.lang.String" }
+  - { kind: "call", method: "<juliet.bench.BenchMocks$MockHttpServletRequest: java.lang.String getQueryString()>", index: "result", type: "java.lang.String" }
+  - { kind: "call", method: "<javax.servlet.http.HttpServletRequest: javax.servlet.http.Cookie[] getCookies()>", index: "result", type: "javax.servlet.http.Cookie[]" }
+  - { kind: "call", method: "<juliet.bench.BenchMocks$MockHttpServletRequest: javax.servlet.http.Cookie[] getCookies()>", index: "result", type: "javax.servlet.http.Cookie[]" }
+  - { kind: "call", method: "<javax.servlet.http.HttpServletRequest: java.lang.String getHeader(java.lang.String)>", index: "result", type: "java.lang.String" }
+  - { kind: "call", method: "<juliet.bench.BenchMocks$MockHttpServletRequest: java.lang.String getHeader(java.lang.String)>", index: "result", type: "java.lang.String" }
+  - { kind: "call", method: "<javax.servlet.http.HttpServletRequest: java.util.Enumeration getHeaders(java.lang.String)>", index: "result", type: "java.util.Enumeration" }
+  - { kind: "call", method: "<juliet.bench.BenchMocks$MockHttpServletRequest: java.util.Enumeration getHeaders(java.lang.String)>", index: "result", type: "java.util.Enumeration" }
+  - { kind: "call", method: "<javax.servlet.http.HttpSession: java.lang.Object getAttribute(java.lang.String)>", index: "result", type: "java.lang.Object" }
+  - { kind: "call", method: "<java.util.Properties: java.lang.String getProperty(java.lang.String)>", index: "result", type: "java.lang.String" }
+
+sinks:
+  - { method: "<java.io.PrintWriter: void println(java.lang.String)>", index: "0" }
+  - { method: "<java.io.PrintWriter: void println(java.lang.Object)>", index: "0" }
+  - { method: "<java.io.PrintWriter: void write(java.lang.String)>", index: "0" }
+  - { method: "<java.sql.Statement: boolean execute(java.lang.String)>", index: "0" }
+  - { method: "<juliet.bench.BenchMocks$MockStatement: boolean execute(java.lang.String)>", index: "0" }
+  - { method: "<java.sql.Statement: java.sql.ResultSet executeQuery(java.lang.String)>", index: "0" }
+  - { method: "<juliet.bench.BenchMocks$MockStatement: java.sql.ResultSet executeQuery(java.lang.String)>", index: "0" }
+  - { method: "<java.sql.Statement: int executeUpdate(java.lang.String)>", index: "0" }
+  - { method: "<juliet.bench.BenchMocks$MockStatement: int executeUpdate(java.lang.String)>", index: "0" }
+  - { method: "<java.sql.Statement: void addBatch(java.lang.String)>", index: "0" }
+  - { method: "<juliet.bench.BenchMocks$MockStatement: void addBatch(java.lang.String)>", index: "0" }
+  - { method: "<java.sql.Connection: java.sql.PreparedStatement prepareStatement(java.lang.String)>", index: "0" }
+  - { method: "<juliet.bench.BenchMocks$MockConnection: java.sql.PreparedStatement prepareStatement(java.lang.String)>", index: "0" }
+  - { method: "<javax.servlet.http.HttpServletResponse: void sendRedirect(java.lang.String)>", index: "0" }
+  - { method: "<juliet.bench.BenchMocks$MockHttpServletResponse: void sendRedirect(java.lang.String)>", index: "0" }
+  - { method: "<javax.servlet.http.HttpServletResponse: void addCookie(javax.servlet.http.Cookie)>", index: "0" }
+  - { method: "<juliet.bench.BenchMocks$MockHttpServletResponse: void addCookie(javax.servlet.http.Cookie)>", index: "0" }
+  - { method: "<javax.servlet.http.HttpServletResponse: void addHeader(java.lang.String,java.lang.String)>", index: "1" }
+  - { method: "<juliet.bench.BenchMocks$MockHttpServletResponse: void addHeader(java.lang.String,java.lang.String)>", index: "1" }
+  - { method: "<javax.servlet.http.HttpServletResponse: void setHeader(java.lang.String,java.lang.String)>", index: "1" }
+  - { method: "<juliet.bench.BenchMocks$MockHttpServletResponse: void setHeader(java.lang.String,java.lang.String)>", index: "1" }
+  - { method: "<java.io.FileInputStream: void <init>(java.lang.String)>", index: "0" }
+  - { method: "<java.io.FileInputStream: void <init>(java.io.File)>", index: "0" }
+  - { method: "<java.lang.Runtime: java.lang.Process exec(java.lang.String)>", index: "0" }
+  - { method: "<java.lang.Runtime: java.lang.Process exec(java.lang.String)>", index: "0" }
+  - { method: "<java.lang.Runtime: java.lang.Process exec(java.lang.String[])>", index: "0" }
+  - { method: "<javax.xml.xpath.XPath: java.lang.Object evaluate(java.lang.String,org.xml.sax.InputSource,javax.xml.namespace.QName)>", index: "0" }
+  - { method: "<com.sun.org.apache.xpath.internal.jaxp.XPathImpl: java.lang.Object evaluate(java.lang.String,org.xml.sax.InputSource,javax.xml.namespace.QName)>", index: "0" }
+  - { method: "<javax.xml.xpath.XPath: java.lang.String evaluate(java.lang.String,org.xml.sax.InputSource)>", index: "0" }
+  - { method: "<com.sun.org.apache.xpath.internal.jaxp.XPathImpl: java.lang.String evaluate(java.lang.String,org.xml.sax.InputSource)>", index: "0" }
+
+transfers:
+  - { method: "<java.lang.String: java.lang.String concat(java.lang.String)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.lang.String: java.lang.String concat(java.lang.String)>", from: "0", to: "result", type: "java.lang.String" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.AbstractStringBuilder)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(char[])>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(boolean)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(char)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(int)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(long)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(float)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(double)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.Appendable append(char)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.Appendable append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.StringBuffer)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.AbstractStringBuilder)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(char[])>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(boolean)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(char)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(int)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(long)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(float)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(double)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(double)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(float)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(long)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(int)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(char)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(boolean)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(char[])>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.AbstractStringBuilder)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.Appendable append(char)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.Appendable append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.StringBuffer)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(char[])>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(boolean)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(char)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(int)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(long)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(float)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(double)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(double)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(float)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(long)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(int)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(char)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(boolean)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(char[])>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.Appendable append(char)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.Appendable append(java.lang.CharSequence)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.AbstractStringBuilder)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(char[])>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(boolean)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(char)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(int)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(long)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(float)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(double)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.Appendable append(char)>", from: "0", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.Appendable append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.Object)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.String)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.StringBuffer)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.AbstractStringBuilder)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(char[])>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(boolean)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(char)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(int)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(long)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(float)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(double)>", from: "0", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(double)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(float)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(long)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(int)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(char)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(boolean)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(char[])>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.AbstractStringBuilder)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.Appendable append(char)>", from: "0", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuffer: java.lang.Appendable append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.StringBuffer)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(char[])>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(boolean)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(char)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(int)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(long)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(float)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(double)>", from: "0", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(double)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(float)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(long)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(int)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(char)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(boolean)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(char[])>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "0", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.Appendable append(char)>", from: "0", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuilder: java.lang.Appendable append(java.lang.CharSequence)>", from: "0", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.AbstractStringBuilder)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(char[])>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(boolean)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(char)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(int)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(long)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(float)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.AbstractStringBuilder append(double)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.Appendable append(char)>", from: "base", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.Appendable append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.Object)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.String)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.StringBuffer)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.AbstractStringBuilder)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(char[])>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(boolean)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(char)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(int)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(long)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(float)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.StringBuffer append(double)>", from: "base", to: "result", type: "java.lang.StringBuffer" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(double)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(float)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(long)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(int)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(char)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(boolean)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(char[])>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.AbstractStringBuilder)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuffer: java.lang.Appendable append(char)>", from: "base", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuffer: java.lang.Appendable append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.Object)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.String)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.StringBuffer)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(char[])>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(boolean)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(char)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(int)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(long)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(float)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.StringBuilder append(double)>", from: "base", to: "result", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(double)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(float)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(long)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(int)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(char)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(boolean)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(char[])>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.StringBuffer)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.String)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.AbstractStringBuilder append(java.lang.Object)>", from: "base", to: "result", type: "java.lang.AbstractStringBuilder" }
+  - { method: "<java.lang.StringBuilder: java.lang.Appendable append(char)>", from: "base", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.StringBuilder: java.lang.Appendable append(java.lang.CharSequence)>", from: "base", to: "result", type: "java.lang.Appendable" }
+  - { method: "<java.lang.AbstractStringBuilder: java.lang.String toString()>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.lang.StringBuffer: java.lang.String toString()>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.lang.StringBuilder: java.lang.String toString()>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.lang.StringBuilder: void <init>(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuilder" }
+  - { method: "<java.lang.StringBuffer: void <init>(java.lang.String)>", from: "0", to: "base", type: "java.lang.StringBuffer" }
+  - { method: "<java.io.File: void <init>(java.lang.String)>", from: "0", to: "base", type: "java.io.File" }
+  - { method: "<javax.servlet.http.Cookie: void <init>(java.lang.String,java.lang.String)>", from: "1", to: "base", type: "javax.servlet.http.Cookie" }
+  - { method: "<java.lang.String: java.lang.String replaceAll(java.lang.String,java.lang.String)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.lang.String: java.lang.String[] split(java.lang.String)>", from: "base", to: "result[*]", type: "java.lang.String" }
+  - { method: "<java.util.Map: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.LinkedHashMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Hashtable: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.EnumMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.HashMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Collections$CheckedMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<com.sun.xml.internal.stream.writers.XMLStreamWriterImpl: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.lang.ProcessEnvironment$StringEnvironment: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.text.AttributedString$AttributeMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Collections$UnmodifiableMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Collections$SynchronizedMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.jar.Attributes: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Properties: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.concurrent.ConcurrentSkipListMap$SubMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.TreeMap$NavigableSubMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Collections$EmptyMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.ImmutableCollections$MapN: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.ImmutableCollections$Map1: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Collections$SingletonMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.TreeMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.concurrent.ConcurrentHashMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.concurrent.ConcurrentSkipListMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<sun.util.PreHashedMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<com.sun.org.apache.xerces.internal.impl.xs.util.XSNamedMapImpl: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.security.Provider: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.IdentityHashMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.AbstractMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.WeakHashMap: java.lang.Object get(java.lang.Object)>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.util.Map: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.Map" }
+  - { method: "<java.util.Hashtable: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.Hashtable" }
+  - { method: "<java.util.EnumMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.EnumMap" }
+  - { method: "<java.util.HashMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.HashMap" }
+  - { method: "<java.util.Collections$CheckedMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.Collections$CheckedMap" }
+  - { method: "<java.lang.ProcessEnvironment$StringEnvironment: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.lang.ProcessEnvironment$StringEnvironment" }
+  - { method: "<java.util.Collections$UnmodifiableMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.Collections$UnmodifiableMap" }
+  - { method: "<java.util.Collections$SynchronizedMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.Collections$SynchronizedMap" }
+  - { method: "<java.util.jar.Attributes: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.jar.Attributes" }
+  - { method: "<java.util.ImmutableCollections$AbstractImmutableMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.ImmutableCollections$AbstractImmutableMap" }
+  - { method: "<java.util.Properties: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.Properties" }
+  - { method: "<java.util.concurrent.ConcurrentSkipListMap$SubMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.concurrent.ConcurrentSkipListMap$SubMap" }
+  - { method: "<java.util.TreeMap$NavigableSubMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.TreeMap$NavigableSubMap" }
+  - { method: "<java.util.TreeMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.TreeMap" }
+  - { method: "<java.util.concurrent.ConcurrentHashMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.concurrent.ConcurrentHashMap" }
+  - { method: "<java.util.concurrent.ConcurrentSkipListMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.concurrent.ConcurrentSkipListMap" }
+  - { method: "<sun.util.PreHashedMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "sun.util.PreHashedMap" }
+  - { method: "<java.security.Provider: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.security.Provider" }
+  - { method: "<java.util.IdentityHashMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.IdentityHashMap" }
+  - { method: "<java.util.AbstractMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.AbstractMap" }
+  - { method: "<java.util.WeakHashMap: java.lang.Object put(java.lang.Object,java.lang.Object)>", from: "1", to: "base", type: "java.util.WeakHashMap" }
+  - { method: "<java.io.ObjectOutput: void writeObject(java.lang.Object)>", from: "0", to: "base", type: "java.io.ObjectOutput" }
+  - { method: "<java.io.ObjectOutputStream: void writeObject(java.lang.Object)>", from: "0", to: "base", type: "java.io.ObjectOutputStream" }
+  - { method: "<java.io.ObjectOutputStream: void <init>(java.io.OutputStream)>", from: "base", to: "0", type: "java.io.OutputStream" }
+  - { method: "<java.io.ByteArrayOutputStream: byte[] toByteArray()>", from: "base", to: "result", type: "byte[]" }
+  - { method: "<java.io.ByteArrayInputStream: void <init>(byte[])>", from: "0", to: "base", type: "java.io.ByteArrayInputStream" }
+  - { method: "<java.io.ObjectInputStream: void <init>(java.io.InputStream)>", from: "0", to: "base", type: "java.io.ObjectInputStream" }
+  - { method: "<java.io.ObjectInput: java.lang.Object readObject()>", from: "base", to: "result", type: "java.lang.String" }
+  - { method: "<java.io.ObjectInputStream: java.lang.Object readObject()>", from: "base", to: "result", type: "java.lang.String" }
+
+sanitizers:
+  - { kind: "param", method: "<java.sql.PreparedStatement: void setString(int,java.lang.String)>", index: "1" }
+  - { kind: "param", method: "<juliet.bench.BenchMocks$MockPreparedStatement: void setString(int,java.lang.String)>", index: "1" }
+  - { kind: "param", method: "<java.net.URLEncoder: java.lang.String encode(java.lang.String,java.lang.String)>", index: "0" }
+  - { kind: "param", method: "<org.apache.commons.lang.StringEscapeUtils: java.lang.String escapeXml(java.lang.String)>", index: "0" }
+
+callSiteMode: true
+
+[Pointer analysis] elapsed time: 0.29s; CPU usage: start 15.07%, peak 18.18%, end 16.82%; Memory usage: start 191MB, peak 191MB, end 216MB
+Detected 37 taint flow(s):
+TaintFlow{<juliet.bench.cases.Case_001: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L20] data = invokeinterface request.getParameter(%c11)/result -> <juliet.bench.cases.Case_001: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[21@L38] %v20 = invokeinterface sqlStatement.execute(%v19)/0}
+TaintFlow{<juliet.bench.cases.Case_002: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L18] data = invokeinterface request.getParameter(%c8)/result -> <juliet.bench.cases.Case_002: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[22@L40] process = invokevirtual %v14.exec(%v18)/0}
+TaintFlow{<juliet.bench.cases.Case_003: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L17] data = invokeinterface request.getParameter(%c6)/result -> <juliet.bench.cases.Case_003: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[18@L29] invokevirtual %v8.println(%v16)/0}
+TaintFlow{<juliet.bench.cases.Case_004: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L21] data = invokeinterface request.getParameter(%c14)/result -> <juliet.bench.cases.Case_004: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[32@L53] invokespecial %v28.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_005: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L18] data = invokeinterface request.getParameter(%c7)/result -> <juliet.bench.cases.Case_005: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[13@L33] invokeinterface response.addCookie(cookieSink)/0}
+TaintFlow{<juliet.bench.cases.Case_007: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[2@L19] data = invokeinterface request.getParameter(%c4)/result -> <juliet.bench.cases.Case_007b: void sinkStep_1(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[15@L24] %v18 = invokeinterface sqlStatement.execute(%v17)/0}
+TaintFlow{<juliet.bench.cases.Case_008b: java.lang.String sourceStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L18] data = invokeinterface request.getParameter(%c6)/result -> <juliet.bench.cases.Case_008: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[21@L34] process = invokevirtual %v15.exec(%v19)/0}
+TaintFlow{<juliet.bench.cases.Case_009b: java.lang.String sourceStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L17] data = invokeinterface request.getParameter(%c6)/result -> <juliet.bench.cases.Case_009: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[16@L23] invokevirtual %v8.println(%v16)/0}
+TaintFlow{<juliet.bench.cases.Case_010b: java.lang.String sourceStep_1(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L19] data = invokeinterface request.getParameter(%c6)/result -> <juliet.bench.cases.Case_010: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[31@L47] invokespecial %v29.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_011: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[2@L19] data = invokeinterface request.getParameter(%c4)/result -> <juliet.bench.cases.Case_011b: void sinkStep_1(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[7@L19] invokeinterface response.addCookie(cookieSink)/0}
+TaintFlow{<juliet.bench.cases.Case_013: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L15] data = invokeinterface request.getParameter(%c4)/result -> <juliet.bench.cases.Case_013e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[13@L25] %v16 = invokeinterface sqlStatement.execute(%v15)/0}
+TaintFlow{<juliet.bench.cases.Case_014: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L16] data = invokeinterface request.getParameter(%c4)/result -> <juliet.bench.cases.Case_014e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[16@L26] process = invokevirtual %v12.exec(%v16)/0}
+TaintFlow{<juliet.bench.cases.Case_015: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L15] data = invokeinterface request.getParameter(%c4)/result -> <juliet.bench.cases.Case_015e: void sinkStep_1(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[11@L15] invokevirtual %v5.println(%v13)/0}
+TaintFlow{<juliet.bench.cases.Case_016: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L17] data = invokeinterface request.getParameter(%c4)/result -> <juliet.bench.cases.Case_016e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[26@L39] invokespecial %v26.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_017: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L15] data = invokeinterface request.getParameter(%c4)/result -> <juliet.bench.cases.Case_017e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L18] invokeinterface response.addCookie(cookieSink)/0}
+TaintFlow{<juliet.bench.cases.Case_019: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L20] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_019b: void sinkStep_1(juliet.bench.cases.Case_019$Container,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[14@L26] %v18 = invokeinterface sqlStatement.execute(%v17)/0}
+TaintFlow{<juliet.bench.cases.Case_020: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L21] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_020b: void sinkStep_2(juliet.bench.cases.Case_020$Container,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[17@L27] process = invokevirtual %v14.exec(%v18)/0}
+TaintFlow{<juliet.bench.cases.Case_021: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L20] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_021b: void sinkStep_1(juliet.bench.cases.Case_021$Container,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[12@L16] invokevirtual %v7.println(%v15)/0}
+TaintFlow{<juliet.bench.cases.Case_022: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L18] %v4 = invokeinterface request.getParameter(%c3)/result -> <juliet.bench.cases.Case_022b: void sinkStep_1(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[27@L40] invokespecial %v27.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_022: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L18] %v4 = invokeinterface request.getParameter(%c3)/result -> <juliet.bench.cases.Case_022b: void sinkStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[27@L121] invokespecial %v27.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_023: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L16] %v4 = invokeinterface request.getParameter(%c3)/result -> <juliet.bench.cases.Case_023b: void sinkStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[5@L19] invokeinterface response.addCookie(cookieSink)/0}
+TaintFlow{<juliet.bench.cases.Case_023: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L16] %v4 = invokeinterface request.getParameter(%c3)/result -> <juliet.bench.cases.Case_023b: void sinkStep_1(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[5@L33] invokeinterface response.addCookie(cookieSink)/0}
+TaintFlow{<juliet.bench.cases.Case_025: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[3@L15] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_025b: void sinkStep_1(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[15@L26] %v19 = invokeinterface sqlStatement.execute(%v18)/0}
+TaintFlow{<juliet.bench.cases.Case_026: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[3@L16] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_026b: void sinkStep_1(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[18@L27] process = invokevirtual %v15.exec(%v19)/0}
+TaintFlow{<juliet.bench.cases.Case_027: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[3@L15] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_027b: void sinkStep_2(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[13@L16] invokevirtual %v8.println(%v16)/0}
+TaintFlow{<juliet.bench.cases.Case_028: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[3@L17] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_028b: void sinkStep_1(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[28@L40] invokespecial %v29.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_029: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[3@L15] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_029b: void sinkStep_2(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[6@L19] invokeinterface response.addCookie(cookieSink)/0}
+TaintFlow{<juliet.bench.cases.Case_031: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L16] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_031b: void sinkStep_2(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[17@L27] %v21 = invokeinterface sqlStatement.execute(%v20)/0}
+TaintFlow{<juliet.bench.cases.Case_032: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L17] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_032b: void sinkStep_1(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[20@L28] process = invokevirtual %v17.exec(%v21)/0}
+TaintFlow{<juliet.bench.cases.Case_033: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L16] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_033b: void sinkStep_2(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[15@L17] invokevirtual %v10.println(%v18)/0}
+TaintFlow{<juliet.bench.cases.Case_034: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L18] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_034b: void sinkStep_1(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[30@L41] invokespecial %v31.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_035: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L16] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_035b: void sinkStep_2(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[8@L20] invokeinterface response.addCookie(cookieSink)/0}
+TaintFlow{<juliet.bench.cases.Case_043: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L15] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_043_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[13@L25] %v16 = invokeinterface sqlStatement.execute(%v15)/0}
+TaintFlow{<juliet.bench.cases.Case_044: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L16] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_044_impl1: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[16@L26] process = invokevirtual %v12.exec(%v16)/0}
+TaintFlow{<juliet.bench.cases.Case_045: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L15] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_045_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[11@L15] invokevirtual %v5.println(%v13)/0}
+TaintFlow{<juliet.bench.cases.Case_046: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L17] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_046_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[26@L39] invokespecial %v26.<init>(file)/0}
+TaintFlow{<juliet.bench.cases.Case_047: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[1@L15] data = invokeinterface request.getParameter(%c5)/result -> <juliet.bench.cases.Case_047_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>[4@L18] invokeinterface response.addCookie(cookieSink)/0}
+[TFGDumper] starts ...
+Source nodes:
+VarNode{<juliet.bench.cases.Case_012: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_043: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_021: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_019: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_031: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_045: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_003: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_025: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_018: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_042: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_006: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_022: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v4}
+VarNode{<juliet.bench.cases.Case_016: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_038: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_013: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_046: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_027: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_035: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_017: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_048: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_036: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_012: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_002: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_026: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_005: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_029: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_006: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_042: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_017: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_047: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_034: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_041: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_031: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_001: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_019: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_036: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_007: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_004: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_010b: java.lang.String sourceStep_1(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_024: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v4}
+VarNode{<juliet.bench.cases.Case_023: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v4}
+VarNode{<juliet.bench.cases.Case_008b: java.lang.String sourceStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_005: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_007: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_043: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_018: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_041: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_040: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_025: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_015: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_028: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_009b: java.lang.String sourceStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_013: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_030: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_011: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_029: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_048: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_001: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_032: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_039: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_037: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_011: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_035: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_014: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_030: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_020: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_047: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_033: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_037: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+VarNode{<juliet.bench.cases.Case_044: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/data}
+Sink nodes:
+VarNode{<juliet.bench.cases.Case_034b: void sinkStep_1(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_016e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_035b: void sinkStep_2(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+VarNode{<juliet.bench.cases.Case_010: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_013e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v15}
+VarNode{<juliet.bench.cases.Case_021b: void sinkStep_1(juliet.bench.cases.Case_021$Container,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v15}
+VarNode{<juliet.bench.cases.Case_019b: void sinkStep_1(juliet.bench.cases.Case_019$Container,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v17}
+VarNode{<juliet.bench.cases.Case_022b: void sinkStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_046_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_027b: void sinkStep_2(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v16}
+VarNode{<juliet.bench.cases.Case_009: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v16}
+VarNode{<juliet.bench.cases.Case_003: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v16}
+VarNode{<juliet.bench.cases.Case_011b: void sinkStep_1(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+VarNode{<juliet.bench.cases.Case_032b: void sinkStep_1(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v21}
+VarNode{<juliet.bench.cases.Case_002: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v18}
+VarNode{<juliet.bench.cases.Case_004: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_031b: void sinkStep_2(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v20}
+VarNode{<juliet.bench.cases.Case_033b: void sinkStep_2(java.util.HashMap,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v18}
+VarNode{<juliet.bench.cases.Case_001: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v19}
+VarNode{<juliet.bench.cases.Case_007b: void sinkStep_1(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v17}
+VarNode{<juliet.bench.cases.Case_028b: void sinkStep_1(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_005: void entry_alpha(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+VarNode{<juliet.bench.cases.Case_020b: void sinkStep_2(juliet.bench.cases.Case_020$Container,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v18}
+VarNode{<juliet.bench.cases.Case_015e: void sinkStep_1(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v13}
+VarNode{<juliet.bench.cases.Case_017e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+VarNode{<juliet.bench.cases.Case_043_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v15}
+VarNode{<juliet.bench.cases.Case_014e: void sinkStep_2(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v16}
+VarNode{<juliet.bench.cases.Case_023b: void sinkStep_2(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+VarNode{<juliet.bench.cases.Case_026b: void sinkStep_1(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v19}
+VarNode{<juliet.bench.cases.Case_045_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v13}
+VarNode{<juliet.bench.cases.Case_022b: void sinkStep_1(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/file}
+VarNode{<juliet.bench.cases.Case_044_impl1: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v16}
+VarNode{<juliet.bench.cases.Case_023b: void sinkStep_1(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+VarNode{<juliet.bench.cases.Case_008: void entry_beta(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v19}
+VarNode{<juliet.bench.cases.Case_029b: void sinkStep_2(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+VarNode{<juliet.bench.cases.Case_025b: void sinkStep_1(java.lang.String[],javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/%v18}
+VarNode{<juliet.bench.cases.Case_047_impl2: void action(java.lang.String,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)>/cookieSink}
+Dumping <REPO_ROOT>/baseline/taie/tai-e-output-evolved/taint-flow-graph.dot
+[TFGDumper] elapsed time: 3.31s; CPU usage: start 15.03%, peak 27.27%, end 0.00%; Memory usage: start 233MB, peak 242MB, end 242MB
+-------------- Pointer analysis statistics: --------------
+#var pointers:                5289 (insens) / 6772 (sens)
+#objects:                     1029 (insens) / 1258 (sens)
+#var points-to:               5344 (insens) / 6492 (sens)
+#static field points-to:      14 (sens)
+#instance field points-to:    265 (sens)
+#array points-to:             584 (sens)
+#reachable methods:           462 (insens) / 2320 (sens)
+#call graph edges:            2320 (insens) / 3369 (sens)
+----------------------------------------
+[pta] elapsed time: 3.91s; CPU usage: start 8.49%, peak 11.11%, end 4.55%; Memory usage: start 229MB, peak 243MB, end 242MB
+[Tai-e] elapsed time: 5.26s; CPU usage: start 0.00%, peak 37.54%, end 0.00%; Memory usage: start 57MB, peak 242MB, end 242MB

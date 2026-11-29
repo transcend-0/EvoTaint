@@ -1,0 +1,698 @@
+{
+  "Case_001": {
+    "category": "branch_predicate",
+    "flow_variant": "11",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_11": "Case_001"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G1": "entry_alpha"
+    }
+  },
+  "Case_002": {
+    "category": "branch_predicate",
+    "flow_variant": "11",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_11": "Case_002"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B1": "entry_alpha"
+    }
+  },
+  "Case_003": {
+    "category": "branch_predicate",
+    "flow_variant": "11",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_11": "Case_003"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B1": "entry_beta"
+    }
+  },
+  "Case_004": {
+    "category": "branch_predicate",
+    "flow_variant": "11",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_11": "Case_004"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B1": "entry_beta"
+    }
+  },
+  "Case_005": {
+    "category": "branch_predicate",
+    "flow_variant": "11",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_11": "Case_005"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G1": "entry_beta"
+    }
+  },
+  "Case_006": {
+    "category": "branch_predicate",
+    "flow_variant": "11",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_11": "Case_006"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G1": "entry_beta"
+    }
+  },
+  "Case_007": {
+    "category": "correlated_flag",
+    "flow_variant": "22",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_22a": "Case_007",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_22b": "Case_007b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G1": "entry_beta"
+    }
+  },
+  "Case_008": {
+    "category": "correlated_flag",
+    "flow_variant": "22",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_22a": "Case_008",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_22b": "Case_008b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B1": "entry_alpha"
+    }
+  },
+  "Case_009": {
+    "category": "correlated_flag",
+    "flow_variant": "22",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_22a": "Case_009",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_22b": "Case_009b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B1": "entry_alpha"
+    }
+  },
+  "Case_010": {
+    "category": "correlated_flag",
+    "flow_variant": "22",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_22a": "Case_010",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_22b": "Case_010b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B1": "entry_beta"
+    }
+  },
+  "Case_011": {
+    "category": "correlated_flag",
+    "flow_variant": "22",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_22a": "Case_011",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_22b": "Case_011b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G1": "entry_beta"
+    }
+  },
+  "Case_012": {
+    "category": "correlated_flag",
+    "flow_variant": "22",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_22a": "Case_012",
+      "CWE643_Xpath_Injection__getParameter_Servlet_22b": "Case_012b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G1": "entry_alpha"
+    }
+  },
+  "Case_013": {
+    "category": "deep_call_chain",
+    "flow_variant": "54",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_54a": "Case_013",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_54b": "Case_013b",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_54c": "Case_013c",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_54d": "Case_013d",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_54e": "Case_013e"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_014": {
+    "category": "deep_call_chain",
+    "flow_variant": "54",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_54a": "Case_014",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_54b": "Case_014b",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_54c": "Case_014c",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_54d": "Case_014d",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_54e": "Case_014e"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_015": {
+    "category": "deep_call_chain",
+    "flow_variant": "54",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_54a": "Case_015",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_54b": "Case_015b",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_54c": "Case_015c",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_54d": "Case_015d",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_54e": "Case_015e"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_016": {
+    "category": "deep_call_chain",
+    "flow_variant": "54",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_54a": "Case_016",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_54b": "Case_016b",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_54c": "Case_016c",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_54d": "Case_016d",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_54e": "Case_016e"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_017": {
+    "category": "deep_call_chain",
+    "flow_variant": "54",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_54a": "Case_017",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_54b": "Case_017b",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_54c": "Case_017c",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_54d": "Case_017d",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_54e": "Case_017e"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_018": {
+    "category": "deep_call_chain",
+    "flow_variant": "54",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_54a": "Case_018",
+      "CWE643_Xpath_Injection__getParameter_Servlet_54b": "Case_018b",
+      "CWE643_Xpath_Injection__getParameter_Servlet_54c": "Case_018c",
+      "CWE643_Xpath_Injection__getParameter_Servlet_54d": "Case_018d",
+      "CWE643_Xpath_Injection__getParameter_Servlet_54e": "Case_018e"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_019": {
+    "category": "field_and_alias",
+    "flow_variant": "67",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_67a": "Case_019",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_67b": "Case_019b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G": "entry_beta"
+    }
+  },
+  "Case_020": {
+    "category": "field_and_alias",
+    "flow_variant": "67",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_67a": "Case_020",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_67b": "Case_020b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_021": {
+    "category": "field_and_alias",
+    "flow_variant": "67",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_67a": "Case_021",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_67b": "Case_021b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_022": {
+    "category": "field_and_alias",
+    "flow_variant": "68",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_68a": "Case_022",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_68b": "Case_022b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_023": {
+    "category": "field_and_alias",
+    "flow_variant": "68",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_68a": "Case_023",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_68b": "Case_023b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_024": {
+    "category": "field_and_alias",
+    "flow_variant": "68",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_68a": "Case_024",
+      "CWE643_Xpath_Injection__getParameter_Servlet_68b": "Case_024b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_025": {
+    "category": "arrays",
+    "flow_variant": "66",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_66a": "Case_025",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_66b": "Case_025b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G": "entry_beta"
+    }
+  },
+  "Case_026": {
+    "category": "arrays",
+    "flow_variant": "66",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_66a": "Case_026",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_66b": "Case_026b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_027": {
+    "category": "arrays",
+    "flow_variant": "66",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_66a": "Case_027",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_66b": "Case_027b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_028": {
+    "category": "arrays",
+    "flow_variant": "66",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_66a": "Case_028",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_66b": "Case_028b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_029": {
+    "category": "arrays",
+    "flow_variant": "66",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_66a": "Case_029",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_66b": "Case_029b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_030": {
+    "category": "arrays",
+    "flow_variant": "66",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_66a": "Case_030",
+      "CWE643_Xpath_Injection__getParameter_Servlet_66b": "Case_030b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G": "entry_beta"
+    }
+  },
+  "Case_031": {
+    "category": "collections",
+    "flow_variant": "74",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_74a": "Case_031",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_74b": "Case_031b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_032": {
+    "category": "collections",
+    "flow_variant": "74",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_74a": "Case_032",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_74b": "Case_032b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_033": {
+    "category": "collections",
+    "flow_variant": "74",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_74a": "Case_033",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_74b": "Case_033b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_034": {
+    "category": "collections",
+    "flow_variant": "74",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_74a": "Case_034",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_74b": "Case_034b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_035": {
+    "category": "collections",
+    "flow_variant": "74",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_74a": "Case_035",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_74b": "Case_035b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_036": {
+    "category": "collections",
+    "flow_variant": "74",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_74a": "Case_036",
+      "CWE643_Xpath_Injection__getParameter_Servlet_74b": "Case_036b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_037": {
+    "category": "serialization",
+    "flow_variant": "75",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_75a": "Case_037",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_75b": "Case_037b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G": "entry_beta"
+    }
+  },
+  "Case_038": {
+    "category": "serialization",
+    "flow_variant": "75",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_75a": "Case_038",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_75b": "Case_038b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_039": {
+    "category": "serialization",
+    "flow_variant": "75",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_75a": "Case_039",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_75b": "Case_039b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_040": {
+    "category": "serialization",
+    "flow_variant": "75",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_75a": "Case_040",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_75b": "Case_040b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_041": {
+    "category": "serialization",
+    "flow_variant": "75",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_75a": "Case_041",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_75b": "Case_041b"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_042": {
+    "category": "serialization",
+    "flow_variant": "75",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_75a": "Case_042",
+      "CWE643_Xpath_Injection__getParameter_Servlet_75b": "Case_042b"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodB2G": "entry_beta"
+    }
+  },
+  "Case_043": {
+    "category": "polymorphism",
+    "flow_variant": "81",
+    "cwe": "CWE89",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_81a": "Case_043",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_81_base": "Case_043_base",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_81_bad": "Case_043_impl2",
+      "CWE89_SQL_Injection__getParameter_Servlet_execute_81_goodB2G": "Case_043_impl1"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_044": {
+    "category": "polymorphism",
+    "flow_variant": "81",
+    "cwe": "CWE78",
+    "flip_alpha_is_good": false,
+    "class_renames": {
+      "CWE78_OS_Command_Injection__getParameter_Servlet_81a": "Case_044",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_81_base": "Case_044_base",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_81_bad": "Case_044_impl1",
+      "CWE78_OS_Command_Injection__getParameter_Servlet_81_goodG2B": "Case_044_impl2"
+    },
+    "entry_map": {
+      "bad": "entry_alpha",
+      "goodG2B": "entry_beta"
+    }
+  },
+  "Case_045": {
+    "category": "polymorphism",
+    "flow_variant": "81",
+    "cwe": "CWE80",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_81a": "Case_045",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_81_base": "Case_045_base",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_81_bad": "Case_045_impl2",
+      "CWE80_XSS__CWE182_Servlet_getParameter_Servlet_81_goodG2B": "Case_045_impl1"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_046": {
+    "category": "polymorphism",
+    "flow_variant": "81",
+    "cwe": "CWE23",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_81a": "Case_046",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_81_base": "Case_046_base",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_81_bad": "Case_046_impl2",
+      "CWE23_Relative_Path_Traversal__getParameter_Servlet_81_goodG2B": "Case_046_impl1"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodG2B": "entry_alpha"
+    }
+  },
+  "Case_047": {
+    "category": "polymorphism",
+    "flow_variant": "81",
+    "cwe": "CWE113",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_81a": "Case_047",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_81_base": "Case_047_base",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_81_bad": "Case_047_impl2",
+      "CWE113_HTTP_Response_Splitting__getParameter_Servlet_addCookieServlet_81_goodB2G": "Case_047_impl1"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  },
+  "Case_048": {
+    "category": "polymorphism",
+    "flow_variant": "81",
+    "cwe": "CWE643",
+    "flip_alpha_is_good": true,
+    "class_renames": {
+      "CWE643_Xpath_Injection__getParameter_Servlet_81a": "Case_048",
+      "CWE643_Xpath_Injection__getParameter_Servlet_81_base": "Case_048_base",
+      "CWE643_Xpath_Injection__getParameter_Servlet_81_bad": "Case_048_impl2",
+      "CWE643_Xpath_Injection__getParameter_Servlet_81_goodB2G": "Case_048_impl1"
+    },
+    "entry_map": {
+      "bad": "entry_beta",
+      "goodB2G": "entry_alpha"
+    }
+  }
+}

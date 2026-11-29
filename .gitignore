@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local tool downloads & intermediate Java build artifacts
+.tools/
+baseline/taie/tai-e-all.jar
+benchmark/build/classes/
+benchmark/build/sources.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
